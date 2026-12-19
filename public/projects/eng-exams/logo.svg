@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="3 -1 100 100">
+  <title>Duck in a hard hat</title>
+  <g stroke="#1b2a3a" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Body -->
+    <path fill="#FFD43B" d="M7 46 C15 57 33 59 50 51 L80 46 C90 52 96 64 90 77 C82 92 34 95 19 85 C8 77 4 62 7 46 Z"/>
+    <!-- Wing -->
+    <path fill="#F7B500" d="M64 69 C57 60 39 59 29 65 C38 77 55 80 64 69 Z"/>
+    <!-- Head -->
+    <circle fill="#FFD43B" cx="64" cy="37" r="20"/>
+    <!-- Beak -->
+    <path fill="#FF8C1A" d="M80 41 C88 37 98 39 98 45 C98 49 90 51 80 50 Z"/>
+    <path fill="#E8700A" d="M80 49 C88 50 95 51 94 54 C92 57 84 56 79 54 Z"/>
+    <!-- Eye -->
+    <circle fill="#1b2a3a" stroke="none" cx="72" cy="38.5" r="4"/>
+    <circle fill="#ffffff" stroke="none" cx="73.6" cy="36.9" r="1.4"/>
+    <g transform="rotate(-8 64 27)">
+      <!-- dome -->
+      <path fill="#F4F6F8" d="M43 29 C43 13 53 5 65 5 C77 5 86 13 86 29 Z"/>
+      <!-- centre ridge, seen from the front-left -->
+      <path fill="#FFFFFF" d="M66 5.2 C77 7 83 16 82 28 L74.5 28 C75.5 18 71.5 10.5 61 6 C62.6 5.5 64.2 5.2 66 5.2 Z"/>
+      <!-- brim with front peak -->
+      <path fill="#C9D1DA" d="M37 28.5 C44 26.2 55 25.4 66 25.4 C80 25.4 91 26.2 97.5 28.6 C100.2 29.6 99.6 33.4 96.4 33.6 C88 34.2 76 33.4 66 33.4 C54 33.4 44 32.4 38.4 31.4 C36.2 31 35.6 29 37 28.5 Z"/>
+    </g>
+  </g>
+</svg>
